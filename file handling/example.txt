@@ -1,0 +1,4 @@
+This is an async example file.
+
+Appended line sync. Fri Nov 28 2025 01:45:41 GMT+0530 (India Standard Time)
+Appended line sync. Fri Nov 28 2025 01:45:41 GMT+0530 (India Standard Time)
